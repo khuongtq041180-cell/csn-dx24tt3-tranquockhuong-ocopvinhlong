@@ -27,6 +27,8 @@ const FALLBACK_SITE_INFO: SiteInfo = {
 
 export default function App() {
   const [catalogData, setCatalogData] = useState<OcopCatalogResponse | null>(null);
+  const [initialLoading, setInitialLoading] = useState(true);
+  const [initialError, setInitialError] = useState<string | null>(null);
   const [selectedProduct, setSelectedProduct] = useState<OcopProduct | null>(null);
   const [isInquiryOpen, setIsInquiryOpen] = useState(false);
   const [inquiryItems, setInquiryItems] = useState<InquiryItem[]>([]);
@@ -36,14 +38,27 @@ export default function App() {
 
     async function loadInitialCatalog() {
       try {
+        setInitialLoading(true);
+        setInitialError(null);
         const res = await fetch('/api/ocop?page=1&limit=8');
-        if (!res.ok) return;
+        if (!res.ok) {
+          throw new Error('Không thể tải danh mục sản phẩm OCOP.');
+        }
         const data: OcopCatalogResponse = await res.json();
         if (active) {
           setCatalogData(data);
         }
       } catch (err) {
         console.error('Failed to initialize OCOP catalog:', err);
+        if (active) {
+          setInitialError(
+            err instanceof Error ? err.message : 'Không thể tải danh mục sản phẩm OCOP.'
+          );
+        }
+      } finally {
+        if (active) {
+          setInitialLoading(false);
+        }
       }
     }
 
@@ -120,6 +135,8 @@ export default function App() {
           initialProducts={catalogData?.products ?? []}
           initialTotal={catalogData?.pagination.total ?? 22}
           initialHasMore={catalogData?.pagination.hasMore ?? true}
+          initialLoading={initialLoading}
+          initialError={initialError}
           onSelectProduct={setSelectedProduct}
           onAddInquiry={handleAddInquiry}
         />

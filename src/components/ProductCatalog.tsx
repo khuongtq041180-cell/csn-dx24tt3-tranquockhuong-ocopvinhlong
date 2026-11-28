@@ -9,6 +9,8 @@ interface ProductCatalogProps {
   initialProducts: OcopProduct[];
   initialTotal: number;
   initialHasMore: boolean;
+  initialLoading?: boolean;
+  initialError?: string | null;
   onSelectProduct: (product: OcopProduct) => void;
   onAddInquiry: (product: OcopProduct) => void;
 }
@@ -21,6 +23,8 @@ export function ProductCatalog({
   initialProducts,
   initialTotal,
   initialHasMore,
+  initialLoading = false,
+  initialError = null,
   onSelectProduct,
   onAddInquiry,
 }: ProductCatalogProps) {
@@ -36,19 +40,24 @@ export function ProductCatalog({
   const [hasMore, setHasMore] = useState<boolean>(initialHasMore);
   const [isLoading, setIsLoading] = useState<boolean>(false);
   const [isLoadingMore, setIsLoadingMore] = useState<boolean>(false);
-  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [errorMessage, setErrorMessage] = useState<string | null>(initialError);
 
   const isFirstRender = useRef(true);
   const sentinelRef = useRef<HTMLDivElement | null>(null);
 
-  // Sync initial SSR/parent load if products were empty initially
   useEffect(() => {
-    if (initialProducts.length > 0 && products.length === 0 && isFirstRender.current) {
+    if (initialProducts.length > 0 && products.length === 0) {
       setProducts(initialProducts);
       setTotal(initialTotal);
       setHasMore(initialHasMore);
     }
   }, [initialProducts, initialTotal, initialHasMore, products.length]);
+
+  useEffect(() => {
+    if (initialError && products.length === 0) {
+      setErrorMessage(initialError);
+    }
+  }, [initialError, products.length]);
 
   // Debounce search input
   useEffect(() => {
@@ -285,7 +294,7 @@ export function ProductCatalog({
         )}
 
         {/* Product Grid */}
-        {isLoading ? (
+        {isLoading || (initialLoading && products.length === 0) ? (
           <div
             aria-label="Đang tải danh sách sản phẩm"
             className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"

@@ -17,7 +17,6 @@ export function ResilientImage({
   fallbackTitle,
 }: ResilientImageProps) {
   const [hasError, setHasError] = useState(false);
-  const [isLoaded, setIsLoaded] = useState(false);
 
   if (hasError || !src) {
     return (
@@ -38,12 +37,6 @@ export function ResilientImage({
 
   return (
     <div className="relative w-full h-full overflow-hidden bg-[#F3F2EE]">
-      {!isLoaded && (
-        <div
-          className="absolute inset-0 bg-[#ECEAE2] animate-pulse"
-          aria-hidden="true"
-        />
-      )}
       <img
         src={src}
         alt={alt}
@@ -51,11 +44,8 @@ export function ResilientImage({
         decoding="async"
         fetchPriority={priority ? 'high' : 'auto'}
         referrerPolicy="no-referrer"
-        onLoad={() => setIsLoaded(true)}
         onError={() => setHasError(true)}
-        className={`${className} transition-opacity duration-300 ${
-          isLoaded ? 'opacity-100' : 'opacity-0'
-        }`}
+        className={className}
       />
     </div>
   );

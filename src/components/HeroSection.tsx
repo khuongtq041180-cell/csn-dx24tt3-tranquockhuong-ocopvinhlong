@@ -63,7 +63,7 @@ export function HeroSection({ siteInfo, stats }: HeroSectionProps) {
           <div className="lg:col-span-6 flex">
             <figure className="relative w-full aspect-[16/10] lg:aspect-auto lg:min-h-[420px] rounded-2xl overflow-hidden border border-[#E6E4DD] bg-[#F3F2EE]">
               <ResilientImage
-                src="/src/assets/images/hero_vinh_long_ocop_1795874816788.jpg"
+                src="/images/ocop/hero_vinh_long_ocop_1795874816788.jpg"
                 alt="Đặc sản OCOP Vĩnh Long gồm Bưởi Năm Roi Bình Minh, Khoai lang tím Bình Tân và Gốm đỏ Mang Thít"
                 className="w-full h-full object-cover"
                 priority
