@@ -1,0 +1,6 @@
+{
+  "name": "OCOP Vĩnh Long – Đặc Sản Chuẩn Mực Đất Chín Rồng",
+  "description": "Cổng thông tin giới thiệu, tra cứu nguồn gốc và kết nối giao thương các sản phẩm OCOP đặc trưng tỉnh Vĩnh Long.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
