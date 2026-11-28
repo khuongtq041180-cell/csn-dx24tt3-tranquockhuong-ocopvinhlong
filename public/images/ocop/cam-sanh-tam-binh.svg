@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Cam sành hữu cơ Tam Bình">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F3EC"/>
+      <stop offset="100%" stop-color="#E9E5DA"/>
+    </linearGradient>
+    <radialGradient id="rind" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#65A30D"/>
+      <stop offset="60%" stop-color="#3F6212"/>
+      <stop offset="100%" stop-color="#1E3A0F"/>
+    </radialGradient>
+    <radialGradient id="flesh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="485" rx="220" ry="26" fill="#D6D1C4"/>
+  <rect x="180" y="455" width="440" height="24" rx="4" fill="#EFECE4" stroke="#D5D0C3" stroke-width="1.5"/>
+  <!-- Whole Orange -->
+  <circle cx="330" cy="310" r="128" fill="url(#rind)"/>
+  <circle cx="290" cy="270" r="6" fill="#84CC16" opacity="0.4"/>
+  <circle cx="370" cy="295" r="5" fill="#84CC16" opacity="0.35"/>
+  <circle cx="320" cy="355" r="7" fill="#365314" opacity="0.45"/>
+  <circle cx="395" cy="340" r="5" fill="#365314" opacity="0.4"/>
+  <path d="M330 182 C335 152, 355 138, 375 130" stroke="#3F6212" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M342 168 C375 132, 425 140, 435 170 C402 182, 368 184, 342 168 Z" fill="#4D7C0F"/>
+  <!-- Halved Orange -->
+  <circle cx="495" cy="365" r="95" fill="#3F6212"/>
+  <circle cx="495" cy="365" r="84" fill="#FEF3C7"/>
+  <circle cx="495" cy="365" r="76" fill="url(#flesh)"/>
+  <g stroke="#FEF3C7" stroke-width="3">
+    <line x1="495" y1="289" x2="495" y2="441"/>
+    <line x1="419" y1="365" x2="571" y2="365"/>
+    <line x1="441" y1="311" x2="549" y2="419"/>
+    <line x1="549" y1="311" x2="441" y2="419"/>
+  </g>
+  <circle cx="495" cy="365" r="10" fill="#FEF3C7"/>
+</svg>

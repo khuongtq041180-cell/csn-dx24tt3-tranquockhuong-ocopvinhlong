@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Chiếu lát dệt hoa văn Vũng Liêm">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#E9E5D8"/>
+    </linearGradient>
+    <linearGradient id="mat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DFC99B"/>
+      <stop offset="50%" stop-color="#EFE1C2"/>
+      <stop offset="100%" stop-color="#C8AF7D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="480" rx="240" ry="24" fill="#D5CFC1"/>
+  <!-- Unrolled woven sedge mat diagonal view -->
+  <polygon points="180,435 560,435 640,320 260,320" fill="url(#mat)" stroke="#A68B5B" stroke-width="2"/>
+  <!-- Traditional crimson & green border pattern -->
+  <polygon points="210,420 535,420 595,335 270,335" fill="none" stroke="#991B1B" stroke-width="4"/>
+  <polygon points="230,408 515,408 565,346 280,346" fill="none" stroke="#1B5E3A" stroke-width="2.5"/>
+  <!-- Rolled cylinder edge on the left -->
+  <rect x="200" y="195" width="380" height="125" rx="60" fill="url(#mat)" stroke="#A68B5B" stroke-width="2"/>
+  <ellipse cx="260" cy="257" rx="45" ry="62" fill="#C4AA78" stroke="#8C7348" stroke-width="2"/>
+  <ellipse cx="260" cy="257" rx="28" ry="38" fill="#E6D4AE" stroke="#8C7348" stroke-width="1.5"/>
+  <ellipse cx="260" cy="257" rx="12" ry="16" fill="#785E36"/>
+</svg>

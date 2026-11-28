@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Gạo hữu cơ Nàng Thơm Vũng Liêm">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F4EE"/>
+      <stop offset="100%" stop-color="#EAE6DA"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6DCCB"/>
+      <stop offset="100%" stop-color="#CDBFA6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="485" rx="225" ry="25" fill="#D5CFC2"/>
+  <!-- Woven burlap rice sack -->
+  <path d="M235 205 Q400 185 565 205 L585 450 Q400 475 215 450 Z" fill="url(#bag)" stroke="#B6A589" stroke-width="2"/>
+  <rect x="275" y="265" width="250" height="125" rx="6" fill="#FAF8F3" stroke="#C8BCAA" stroke-width="1.5"/>
+  <!-- Rice stalk emblem -->
+  <path d="M400 365 L400 288" stroke="#1B5E3A" stroke-width="3"/>
+  <ellipse cx="388" cy="305" rx="9" ry="4" fill="#D97706" transform="rotate(-35 388 305)"/>
+  <ellipse cx="412" cy="312" rx="9" ry="4" fill="#D97706" transform="rotate(35 412 312)"/>
+  <ellipse cx="388" cy="326" rx="9" ry="4" fill="#D97706" transform="rotate(-35 388 326)"/>
+  <ellipse cx="412" cy="333" rx="9" ry="4" fill="#D97706" transform="rotate(35 412 333)"/>
+  <ellipse cx="388" cy="347" rx="9" ry="4" fill="#D97706" transform="rotate(-35 388 347)"/>
+  <!-- Bowl of white rice in front -->
+  <path d="M440 420 Q520 500 600 420 Z" fill="#1B5E3A"/>
+  <ellipse cx="520" cy="420" rx="80" ry="20" fill="#FAF8F5"/>
+  <path d="M452 420 Q520 370 588 420 Z" fill="#FFFFFF" stroke="#E5E1D6" stroke-width="1.5"/>
+</svg>

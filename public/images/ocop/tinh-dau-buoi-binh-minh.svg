@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Tinh dầu vỏ bưởi nguyên chất">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#E9E5D8"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="45%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="482" rx="200" ry="24" fill="#D5CFC1"/>
+  <!-- Travertine stone plinth -->
+  <rect x="275" y="425" width="250" height="45" rx="4" fill="#EAE6DC" stroke="#CFC9BB" stroke-width="1.5"/>
+  <!-- Amber dropper bottle -->
+  <rect x="345" y="210" width="110" height="215" rx="16" fill="url(#amber)"/>
+  <rect x="378" y="175" width="44" height="38" fill="#1C1917"/>
+  <path d="M385 175 L385 135 Q400 120 415 135 L415 175 Z" fill="#292524"/>
+  <!-- Minimalist cream label -->
+  <rect x="357" y="260" width="86" height="125" rx="4" fill="#FAF8F3"/>
+  <circle cx="400" cy="308" r="20" fill="#1B5E3A" opacity="0.18"/>
+  <path d="M400 294 C390 306, 390 320, 400 326 C410 320, 410 306, 400 294 Z" fill="#1B5E3A"/>
+  <!-- Fresh green pomelo leaf beside bottle -->
+  <path d="M270 425 C285 375, 330 370, 345 405 C320 428, 290 432, 270 425 Z" fill="#3F6212"/>
+</svg>

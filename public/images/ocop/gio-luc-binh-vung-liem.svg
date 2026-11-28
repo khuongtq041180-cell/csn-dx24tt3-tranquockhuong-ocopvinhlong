@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Giỏ xách lục bình đan thủ công">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#E9E5D8"/>
+    </linearGradient>
+    <linearGradient id="weave" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D6B585"/>
+      <stop offset="100%" stop-color="#A67B49"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="482" rx="215" ry="25" fill="#D5CFC1"/>
+  <!-- Woven handles -->
+  <path d="M325 220 C325 125, 475 125, 475 220" stroke="#9C6F3E" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <!-- Basket body -->
+  <path d="M235 220 L565 220 L525 450 Q400 475 275 450 Z" fill="url(#weave)" stroke="#8C6239" stroke-width="3"/>
+  <!-- Woven cross-hatch texture lines -->
+  <g stroke="#8C6239" stroke-width="2" opacity="0.45">
+    <line x1="250" y1="270" x2="550" y2="270"/>
+    <line x1="260" y1="320" x2="540" y2="320"/>
+    <line x1="268" y1="370" x2="532" y2="370"/>
+    <line x1="274" y1="420" x2="526" y2="420"/>
+    <line x1="315" y1="220" x2="335" y2="455"/>
+    <line x1="400" y1="220" x2="400" y2="462"/>
+    <line x1="485" y1="220" x2="465" y2="455"/>
+  </g>
+</svg>

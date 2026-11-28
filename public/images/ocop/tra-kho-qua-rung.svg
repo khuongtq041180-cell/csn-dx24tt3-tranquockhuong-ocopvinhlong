@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Trà khổ qua rừng túi lọc">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F3EC"/>
+      <stop offset="100%" stop-color="#E9E5D8"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22543D"/>
+      <stop offset="100%" stop-color="#143625"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="482" rx="220" ry="24" fill="#D5CFC1"/>
+  <!-- Minimalist tea box -->
+  <rect x="235" y="175" width="210" height="280" rx="10" fill="url(#box)"/>
+  <rect x="260" y="210" width="160" height="190" rx="6" fill="#FAF8F3"/>
+  <path d="M340 260 C315 280, 315 320, 340 340 C365 320, 365 280, 340 260 Z" fill="#1B5E3A"/>
+  <!-- Ceramic teacup with warm amber tea -->
+  <ellipse cx="515" cy="445" rx="90" ry="20" fill="#DDD7C8"/>
+  <path d="M445 360 L585 360 Q575 445 515 445 Q455 445 445 360 Z" fill="#FAF8F3" stroke="#C9C2B2" stroke-width="2"/>
+  <ellipse cx="515" cy="360" rx="70" ry="18" fill="#D97706" opacity="0.85"/>
+  <path d="M582 375 C612 375, 612 415, 576 418" stroke="#C9C2B2" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>
